@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Library>
+	<Book id="1">
+		<Title>Clean Code</Title>
+		<Author>Robert Martin</Author>
+		<Year>2008</Year>
+	</Book>
+
+	<Book id="2">
+		<Title>C# in Depth</Title>
+		<Author>Jon Skeet</Author>
+		<Year>2019</Year>
+	</Book>
+</Library>

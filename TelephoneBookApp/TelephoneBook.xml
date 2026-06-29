@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MyContacts>
+	<Contact TelephoneNumber="+380671112233">Іван Петренко</Contact>
+	<Contact TelephoneNumber="+380501234567">Олена Коваль</Contact>
+	<Contact TelephoneNumber="+380931112244">Андрій Сидоренко</Contact>
+	<Contact TelephoneNumber="+380661234555">Марія Іваненко</Contact>
+</MyContacts>
